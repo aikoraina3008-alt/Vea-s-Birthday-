@@ -50,3 +50,149 @@ h1 {
 
 h2 {
   font-size: 22px;
+}
+
+h2 span {
+  color: #ff3da5;
+}
+
+p {
+  line-height: 1.7;
+}
+
+.terminal {
+  color: #ffb1d9;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 14px 24px;
+  background: transparent;
+  border: 1px solid #ff65b4;
+  color: #ff9dcc;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff3da544;
+}
+
+button:hover {
+  background: #ff65b4;
+  color: #05050a;
+  box-shadow: 0 0 25px #ff65b4;
+}
+
+.loading {
+  width: 230px;
+  height: 9px;
+  border: 1px solid #ff65b4;
+  margin-top: 20px;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: #ff65b4;
+  box-shadow: 0 0 15px #ff65b4;
+}
+
+#number {
+  font-size: 100px;
+  color: #ff80c4;
+}
+
+.cake {
+  font-size: 100px;
+  filter: drop-shadow(0 0 20px #ff65b4);
+  animation: float 2s infinite;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  max-width: 430px;
+  margin: 25px auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border: 2px solid #ff65b4;
+  box-shadow: 0 0 15px #ff65b466;
+  border-radius: 8px;
+}
+
+.message {
+  max-width: 480px;
+  width: 100%;
+  padding: 25px;
+  background: #15101b;
+  border: 1px solid #ff65b4;
+  box-shadow: 0 0 20px #ff65b433;
+  line-height: 1.9;
+  text-align: left;
+}
+
+.message h2 {
+  text-align: center;
+  color: #ff9dcc;
+}
+
+.signature {
+  text-align: right;
+  color: #ff9dcc;
+}
+
+.heart-gallery {
+  width: min(90vw, 380px);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  transform: rotate(-5deg);
+  margin: 30px auto;
+}
+
+.heart-gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px solid #ff80c4;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #ff65b477;
+}
+
+#musicToggle {
+  position: fixed;
+  z-index: 5;
+  bottom: 15px;
+  right: 15px;
+  margin: 0;
+  padding: 10px 13px;
+  font-size: 11px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media(max-width: 380px) {
+  .gallery img {
+    height: 135px;
+  }
+}
