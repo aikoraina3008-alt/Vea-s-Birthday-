@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VEANEISHA | Birthday Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="matrix"></canvas>
+
+  <!-- INTRO -->
+  <main id="boot" class="screen">
+    <p class="terminal">> SYSTEM INITIALIZING...</p>
+    <h1>VEA</h1>
+    <p>Loading something special for you...</p>
+    <div class="loading">
+      <div id="progress"></div>
+    </div>
+    <p id="loadingText">0%</p>
+  </main>
+
+  <!-- COUNTDOWN -->
+  <main id="countdown" class="screen hidden">
+    <h1 id="number">3</h1>
+    <p class="terminal">PREPARING SURPRISE...</p>
+  </main>
+
+  <!-- BIRTHDAY -->
+  <main id="birthday" class="screen hidden">
+    <p class="terminal">[ SYSTEM MESSAGE ]</p>
+    <h1>HAPPY BIRTHDAY</h1>
+    <h2>TO VEA <span>♥</span></h2>
+    <p>Sweet Seventeen · 17.0</p>
+    <button onclick="showCake()">CONTINUE →</button>
+  </main>
+
+  <!-- CAKE -->
+  <main id="cake" class="screen hidden">
+    <p class="terminal">[ BIRTHDAY MODE ACTIVATED ]</p>
+    <div class="cake">🎂</div>
+    <h1>Make a Wish, Vengg!!</h1>
+    <p>May all your wishes come true.</p>
+    <button onclick="showMemories()">OPEN YOUR GIFT ♥</button>
+  </main>
+
+  <!-- MEMORIES -->
+  <main id="memories" class="screen hidden">
+    <p class="terminal">[ MEMORY DATABASE FOUND ]</p>
+    <h1>My Favorite Baddie <3</h1>
+
+    <div class="gallery">
+      <img src="images/IMG_20261213_070124.jpg" alt="Memory 1">
+      <img src="images/IMG_20261213_165229.jpg" alt="Memory 2">
+      <img src="images/vicnsha.wijaya_844f43206d4c43078a1df6d3a032ef57.jpg" alt="Memory 3">
+      <img src="images/vicnsha.wijaya_a1d81cdd5ae3469790247d15510f9bc0.jpg" alt="Memory 4">
+    </div>
+
+    <button onclick="showLetter()">READ MESSAGE →</button>
+  </main>
+
+  <!-- LETTER -->
+  <main id="letter" class="screen hidden">
+    <p class="terminal">> opening secret_message.txt</p>
+    <div class="message">
+      <h2>Dear Vea ♥</h2>
+
+      <p>
+        Happy 17th birthday, Vengg!!
+      </p>
+
+      <p>
+        Thank you for being part of my life,
+        for every laugh, every random moment,
+        and every memory we've created.
+      </p>
+
+      <p>
+        I hope your seventeenth year brings
+        you happiness, beautiful opportunities,
+        and everything your heart wishes for.
+      </p>
+
+      <p>
+        Never stop being the amazing person
+        you are. I'm lucky to call you my bestie.
+      </p>
+
+      <p>
+        Love you always! ♥
+      </p>
+
+      <p class="signature">
+        - Aiko εïз
+      </p>
+    </div>
+
+    <button onclick="showHeart()">FINAL SURPRISE →</button>
+  </main>
+
+  <!-- HEART COLLAGE -->
+  <main id="heart" class="screen hidden">
+    <p class="terminal">[ FINAL FILE UNLOCKED ]</p>
+    <h1>FOREVER US ♥</h1>
+
+    <div class="heart-gallery">
+      <img src="images/MYXJ_20261213184411686_save.jpg">
+      <img src="images/MYXJ_20261213174932263_save.jpg">
+      <img src="images/MYXJ_20261213174231640_save.jpg">
+      <img src="images/MYXJ_20261213184342816_save.jpg">
+    </div>
+
+    <p>Some memories are forever.</p>
+    <h2>Happy Sweet Seventeen, Vea!</h2>
+  </main>
+
+  <!-- MUSIC -->
+  <audio id="music" src="music/lv_0_20261213182612.mp3" loop></audio>
+
+  <button id="musicToggle" onclick="toggleMusic()">
+    ♫ MUSIC OFF
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
